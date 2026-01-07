@@ -23,7 +23,11 @@ import androidx.compose.ui.res.dimensionResource
 import androidx.compose.ui.res.stringResource
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.myroomdatabase.R
+import com.example.myroomdatabase.view.route.DestinasiEntry
 import com.example.myroomdatabase.viewmodel.DetailSiswa
+import com.example.myroomdatabase.viewmodel.EntryViewModel
+import com.example.myroomdatabase.viewmodel.UIStateSiswa
+import com.example.myroomdatabase.viewmodel.provider.PenyediaViewModel
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
