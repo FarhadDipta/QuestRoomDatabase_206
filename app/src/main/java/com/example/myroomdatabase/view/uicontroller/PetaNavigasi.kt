@@ -9,10 +9,10 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
-import com.example.myroomdatabase.view.route.DetailSiswaScreen
-import com.example.myroomdatabase.view.route.EditSiswaScreen
-import com.example.myroomdatabase.view.route.EntrySiswaScreen
-import com.example.myroomdatabase.view.route.HomeScreen
+import com.example.myroomdatabase.view.DetailSiswaScreen
+import com.example.myroomdatabase.view.EditSiswaScreen
+import com.example.myroomdatabase.view.EntrySiswaScreen
+import com.example.myroomdatabase.view.HomeScreen
 import com.example.myroomdatabase.view.route.DestinasiDetailSiswa
 import com.example.myroomdatabase.view.route.DestinasiDetailSiswa.itemIdArg
 import com.example.myroomdatabase.view.route.DestinasiEditSiswa
