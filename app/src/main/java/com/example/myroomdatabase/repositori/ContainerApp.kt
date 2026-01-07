@@ -1,5 +1,6 @@
 package com.example.myroomdatabase.repositori
 
+import android.app.Application
 import android.content.Context
 
 interface ContainerApp{
@@ -12,5 +13,14 @@ class ContainerDataApp(private val context: Context):
         OfflineRepositoriSiswa(
             DatabaseSiswa.getDatabase(context).siswaDao()
         )
+    }
+}
+
+class AplikasiSiswa : Application() {
+    lateinit var container: com.example.myroomsatu.repositori.ContainerApp
+
+    override fun onCreate(){
+        super.onCreate()
+        container = ContainerDataApp(this)
     }
 }
