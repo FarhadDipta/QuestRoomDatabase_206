@@ -1,5 +1,7 @@
 package com.example.myroomdatabase.repositori
 
+import com.example.myroomdatabase.room.Siswa
+import com.example.myroomdatabase.room.SiswaDao
 import kotlinx.coroutines.flow.Flow
 
 interface RepositoriSiswa {
