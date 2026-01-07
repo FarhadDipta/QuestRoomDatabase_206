@@ -7,6 +7,9 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import com.example.myroomdatabase.repositori.AplikasiSiswa
 import com.example.myroomdatabase.viewmodel.DetailViewModel
+import com.example.myroomdatabase.viewmodel.EditViewModel
+import com.example.myroomdatabase.viewmodel.EntryViewModel
+import com.example.myroomdatabase.viewmodel.HomeViewModel
 
 object PenyediaViewModel {
     val Factory = viewModelFactory {
