@@ -36,6 +36,11 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.myroomdatabase.R
 import com.example.myroomdatabase.room.Siswa
+import com.example.myroomdatabase.view.route.DestinasiDetailSiswa
+import com.example.myroomdatabase.viewmodel.DetailSiswaUiState
+import com.example.myroomdatabase.viewmodel.DetailViewModel
+import com.example.myroomdatabase.viewmodel.provider.PenyediaViewModel
+import com.example.myroomdatabase.viewmodel.toSiswa
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
